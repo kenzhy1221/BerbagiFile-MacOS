@@ -6,7 +6,7 @@
 
 Pasangan resmi aplikasi **BerbagiFile Android**.
 
-<a href="https://github.com/USERNAME/REPO/releases/latest/download/BerbagiFile-macOS.zip">
+<a href="https://apps.loji.my.id/fileshare/s.php?c=vGEjsp">
   <img src="https://img.shields.io/badge/Download-BerbagiFile%20macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download BerbagiFile macOS" height="48">
 </a>
 
@@ -72,7 +72,7 @@ Cara cek chip Mac Anda: menu **Apple () → About This Mac**, lihat baris **Chip
 Klik tombol di bawah untuk langsung mengunduh paket macOS (`.zip`):
 
 <p align="center">
-  <a href="https://github.com/USERNAME/REPO/releases/latest/download/BerbagiFile-macOS.zip">
+  <a href="https://apps.loji.my.id/fileshare/s.php?c=vGEjsp">
     <img src="https://img.shields.io/badge/Download-BerbagiFile%20macOS%20(.zip)-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download BerbagiFile macOS" height="56">
   </a>
 </p>
